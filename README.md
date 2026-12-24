@@ -1,3 +1,12 @@
+---
+tags:
+  - конфета
+  - pixel_art
+  - event
+  - PF_Candy
+---
 # BanhammerCandy
 
-Pixel Art candy for [Candy New Year](https://t.me/PixelFamily_co/46) event.
+![](https://lapkiteam.github.io/BanhammerCandy/banhammer-candy.png) ![](https://lapkiteam.github.io/BanhammerCandy/banhammer-candy-without-wrapper.png)
+
+Нарисовал вот такую конфету для [Candy New Year](https://t.me/PixelFamily_co/46) ивента.
